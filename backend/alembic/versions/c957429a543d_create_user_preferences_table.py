@@ -9,6 +9,10 @@ depends_on = None
 
 
 def upgrade():
+    # A new database already has this from 0001_initial.
+    if "user_preferences" in sa.inspect(op.get_bind()).get_table_names():
+        return
+
     op.create_table(
         "user_preferences",
         sa.Column("id", sa.Integer(), primary_key=True),
