@@ -27,7 +27,7 @@ class Api {
 
   static const String baseUrl = String.fromEnvironment(
     'API_BASE_URL',
-    defaultValue: 'http://192.168.1.19:8000',
+    defaultValue: 'https://opportunudge.vercel.app',
   );
 
   static const storage = FlutterSecureStorage();

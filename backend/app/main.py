@@ -26,7 +26,7 @@ def health():
 
 
 # Change this to the email where users can reach you.
-CONTACT_EMAIL = "your-email@gmail.com"
+CONTACT_EMAIL = "lavisha1207@gmail.com"
 
 
 def page(title: str, body: str) -> str:
